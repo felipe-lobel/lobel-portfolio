@@ -18,10 +18,10 @@ menu_settings:
       url: '#d-publications'
     - title: 'Work in Progress'
       url: '#e-work-in-progress'
-    - title: 'Books'
-      url: '#f-books'
-    - title: 'Teaching'
-      url: '#teaching'
+    # - title: 'Books'
+    #   url: '#f-books'
+    # - title: 'Teaching'
+    #   url: '#teaching'
 
 grid_settings:
   grid_spacing: 10
