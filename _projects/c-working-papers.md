@@ -22,6 +22,24 @@ papers:
       external_url: Journal of Political Economy
       excerpt: This paper studies firms’ margins of response to a historically large payroll tax cut that affects a subset of Brazilian firms. Difference-in-differences estimates based on plausibly exogenous legal variation indicate that the payroll tax reduction causes an increase in employment, wages, and profits, while capital decreases. Responses are substantially more pronounced among small firms, and workers’ earnings gains are concentrated at the top of the distribution. This evidence cannot be reconciled within a competitive framework. I estimate a model that allows for product and labor market power to explain these findings. Reduced-form estimates reveal that consumers pay 65% of payroll taxes, firm owners 23%, and workers 12%. These results establish not only that payroll tax cuts primarily benefit consumers, but also exacerbate within-firm earnings inequality.
 
+    - title: <a href="https://felipelobel.com/assets/Lo_Cle_VAT.pdf" target="_blank"> Market Power and VAT Incidence Along the Production Network </a>
+      link:
+      tags:
+        # - label: Available upon request
+        - label: applied micro
+        - label: theory
+      byline: "with André Clemente"
+      status: Dec 2026. Reject and Resubmit
+      journal: American Economic Review
+      presentation: Stanford University, Columbia University, University of California, Santa Barbara, IIPF
+      media:
+      date:
+      award:
+      draft: 
+      thumbnail: ./images/first_stage_v2_v22.png
+      external_url:
+      excerpt: We study how VAT cuts propagate through production networks. Using a large reform in Brazil and transaction-level administrative tax data, we trace effects on prices and quantities along the supply chain. Difference-indifferences estimates reveal overshifting in distributor prices, indicating that upstream firms absorb part of the tax cut. We interpret these findings through a model of imperfect competition in a vertically linked network. Structural estimates show that the tax cut compresses upstream markups, amplifying pass-through to consumers. Our results challenge the classical VAT neutrality benchmark and the view that incidence can be summarized by consumer market elasticities alone.
+
     - title: <a href="https://felipelobel.com/assets/NBER_wp_BLN_BolsaFam.pdf" target="_blank"> Cash Transfers and Productive Inclusion&#58; Evidence from Bolsa Família </a>
       link:
       tags:
@@ -32,13 +50,13 @@ papers:
       status: June 2026. Revise and Resubmit
       journal: Journal of Political Economy
       presentation: Harvard/ MIT, Stanford University, London School of Economics/ University College of London, Columbia University, University of British Columbia, UCSD, UCSC, World Bank Seminar, George Washington University, World Bank Public Finance Conference
-      media: <a href="https://felipelobel.com/assets/Bolsa_Familia_Valor.pdf" target="_blank"> Valor</a>
+      media: <a href="https://felipelobel.com/assets/Bolsa_Familia_Valor.pdf" target="_blank"> Valor Econômico</a>, <a href="https://felipelobel.com/assets/Interview_Sep_2026.jpeg" target="_blank"> Interview Valor</a>
       date:
       award:
       draft: 
-      thumbnail: ./images/death_total_maindesign_main.png
+      thumbnail: ./images/fig_special_transfer_cpi.png
       external_url:
-      excerpt: We study how cash transfers affect work and health. Exploiting an increase in the generosity of the world's largest cash-transfer program for the extremely poor, we show that the reform raised employment by 5 percent while sharply improving health&#58; hospitalization fell 8 percent and mortality 14 percent, saving roughly 1,000 lives. These findings challenge the view that transfers reduce work. Instead, transfers can relax binding subsistence and health constraints, raise productivity, and expand labor supply. We formalize this mechanism in a model of productive inclusion and use it to evaluate welfare, yielding lessons for antipoverty policy design in low-income settings.
+      excerpt: We study how cash transfers affect work and health. Exploiting an increase in the generosity of the world’s largest cash-transfer program for the extremely poor, we show that the reform raised employment by 5 percent while sharply improving health&#58; hospitalization fell 4 percent and mortality 14 percent, saving roughly 12,000 lives. These findings challenge the view that transfers reduce work. Instead, transfers can relax binding subsistence and health constraints, raise productivity, and expand labor supply. We formalize this mechanism in a model of productive inclusion and use it to evaluate welfare, yielding lessons for antipoverty policy design in low-income settings.
 
     - title: <a href="https://felipelobel.com/assets/Cross_Country_Corporate_Elasticity_website.pdf" target="_blank"> The Elasticity of Corporate Taxable Income Across Countries </a>
       link:
