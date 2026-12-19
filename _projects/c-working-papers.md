@@ -47,7 +47,7 @@ papers:
         - label: applied micro
         - label: theory
       byline: "with Michael Best and Valdemar Neto"
-      status: June 2026. Revise and Resubmit
+      status: Dec 2026. Revised and Resubmitted
       journal: Journal of Political Economy
       presentation: Harvard/ MIT, Stanford University, London School of Economics/ University College of London, Columbia University, University of British Columbia, UCSD, UCSC, World Bank Seminar, George Washington University, World Bank Public Finance Conference
       media: <a href="https://felipelobel.com/assets/Bolsa_Familia_Valor.pdf" target="_blank"> Valor Econômico</a>, <a href="https://felipelobel.com/assets/Interview_Sep_2026.jpeg" target="_blank"> Interview Valor</a>
